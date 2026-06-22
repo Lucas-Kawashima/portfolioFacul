@@ -1,0 +1,160 @@
+/* Remove margens padrão */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    color: #222;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Cabeçalho */
+header {
+    background: #222;
+    color: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 10px 30px;
+
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+/* Menu */
+nav ul {
+    list-style: none;
+    margin-top: 15px;
+}
+
+nav li {
+    display: inline-block;
+    margin: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #00bfff;
+}
+
+/* Seções */
+section {
+    display: none;
+    min-height: 100vh;
+    padding: 120px 40px 40px;
+    animation: aparecer 0.5s;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+section.ativa {
+    display: block;
+    flex: 1;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+/* Sobre Mim*/
+
+.apresentacao {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 30px;
+    margin-bottom: 40px;
+}
+
+.apresentacao img {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.apresentacao p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Projetos */
+.projeto {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+/* Formulário */
+form {
+    max-width: 500px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+/* Rodapé */
+footer {
+    margin-top: auto;
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Tema escuro */
+.dark {
+    background: #121212;
+    color: white;
+}
+
+.dark .projeto {
+    background: #222;
+    color: white;
+}
+
+.dark input,
+.dark textarea {
+    background: #333;
+    color: white;
+    border: 1px solid #555;
+}
